@@ -103,7 +103,7 @@
     "license": "LGPL-3",
     "installable": True,
     "auto_install": True,
-    "application": False,
+    "application": True,
     'price': 79.99,
     'currency': 'USD',
 }

@@ -9,6 +9,6 @@
     'data': ['security/ir.model.access.csv', 'views/report_fields.xml',
              'report/report.xml', 'wizard/report_views.xml'],
     'installable': True,
-    'auto_install': True,
+    'auto_install': False,
     'application': False,
 }
