@@ -1,15 +1,15 @@
 # -*- coding: utf-8 -*-
 {
-    "name": "Purchase Approval Flow",
+    "name": "Approval Flow",
     "version": "19.0.1.0.0",
     "category": "Purchases",
     "sequence": 225,
     "summary": "Multi-step purchase order approval with amount-based levels.",
-    "website": "https://www.zalinotech.com",
-    "author": "Zalino Tech (Private) Limited",
-    "company": "Zalino Tech",
-    "maintainer": "Zalino Tech",
-    "support": "support@zalinotech.com",
+    "website": "https://www.multinet.com.pk",
+    "author": "Multinet Private Limited",
+    "company": "Multinet Private Limited",
+    "maintainer": "Muhammad Osama Nadeem",
+    "support": "osama.nadeem@multinet.com.pk",
     "description": """
 
 Purchase Approval Flow adds a structured approval workflow to Odoo purchase orders.

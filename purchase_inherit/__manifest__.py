@@ -50,7 +50,7 @@
         "hr",
         "approvals",
         "approvals_purchase",
-        "ml_purchase_approval",
+        "ml_approval",
         "account",
         "fw_account_reports",
         "analytic",
