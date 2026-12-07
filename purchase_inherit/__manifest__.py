@@ -3,7 +3,7 @@
 
 {
     "name": "Purchase Control Hub",
-    "version": "19.0.1.1.0",
+    "version": "19.0.1.1.1",
     "category": "Purchases",
     "sequence": -100,
     "summary": """
@@ -98,7 +98,19 @@
         ],
     },
     "images": [
-        "static/description/icon.png",
+        "static/description/cover.png",
+        "static/description/screenshots/ss1.png",
+        "static/description/screenshots/ss2.png",
+        "static/description/screenshots/ss3.png",
+        "static/description/screenshots/ss4.png",
+        "static/description/screenshots/ss5.png",
+        "static/description/screenshots/ss6.png",
+        "static/description/screenshots/ss7.png",
+        "static/description/screenshots/ss8.png",
+        "static/description/screenshots/ss9.png",
+        "static/description/screenshots/ss11.png",
+        "static/description/screenshots/ss12.png",
+        "static/description/screenshots/ss13.png",
     ],
     "license": "LGPL-3",
     "installable": True,
