@@ -104,6 +104,6 @@
     "installable": True,
     "auto_install": True,
     "application": True,
-    'price': 79.99,
+    'price': 89.99,
     'currency': 'USD',
 }
